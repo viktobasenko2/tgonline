@@ -8,3 +8,4 @@ venv/
 *.session
 *.session-journal
 .env
+user_config.json
